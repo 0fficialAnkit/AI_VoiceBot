@@ -1,0 +1,4 @@
+chainlit
+litellm
+python-dotenv
+traceloop-sdk

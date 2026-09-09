@@ -1,0 +1,8 @@
+/.chainlit
+.env
+/.idea
+/__pycache__
+chainlit.md
+venv
+.files
+venv
